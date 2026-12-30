@@ -6,6 +6,10 @@
 
 # 1Cat-vLLM
 
+> PLI Labs keeps the [September 2026 source on `main`](https://github.com/ProprietaryLegal/1Cat-vLLM/tree/b711d5304525dfc0cca6bc8a0bb005f33fe1bbf8) at `b711d53`. The [upstream project](https://github.com/1CatAI/1CatRT) now uses the name 1CatRT. See [PLI Labs](https://github.com/ProprietaryLegal/pli-labs) for current builds.
+>
+> The Hugging Face archives hold the [September 30 source at `839b68c`](https://huggingface.co/ProprietaryLegal/1cat-vllm-sm70-fork) and the October [FP8 block-32 kernels](https://huggingface.co/ProprietaryLegal/sm70-fp8-block32-kernels) and [DeepSeek V4.1 Flash port](https://huggingface.co/ProprietaryLegal/deepseek-v4.1-flash-sm70).
+
 ## Make Volta Fast Again
 
 ### Modern LLM inference for NVIDIA Tesla V100 / SM70
